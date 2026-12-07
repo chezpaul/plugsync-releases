@@ -4,6 +4,15 @@
     <title>PlugSync</title>
     <language>en</language>
     <item>
+      <title>PlugSync 0.1 (144)</title>
+      <pubDate>Mon, 07 Dec 2026 11:44:34 -0800</pubDate>
+      <sparkle:version>144</sparkle:version>
+      <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[One-line header, Pro Tools LED, menu bar only, opens on Updates Available]]></description>
+      <enclosure url="https://github.com/chezpaul/plugsync-releases/releases/download/v0.1-144/PlugSync-0.1-144.zip" sparkle:edSignature="3xlxsFkghMl8q8EEmKqssVTaRisHR9yJ0UmLq11AhmTEAhocRsQG09RjKWFT5Gz+OIjPsD1jj9O3ctl80ny6AQ==" length="6419896" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>PlugSync 0.1 (143)</title>
       <pubDate>Mon, 07 Dec 2026 11:36:28 -0800</pubDate>
       <sparkle:version>143</sparkle:version>
