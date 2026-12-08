@@ -4,6 +4,15 @@
     <title>PlugSync</title>
     <language>en</language>
     <item>
+      <title>PlugSync 0.1 (146)</title>
+      <pubDate>Mon, 07 Dec 2026 17:18:27 -0800</pubDate>
+      <sparkle:version>146</sparkle:version>
+      <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Undo (Cmd-Z) for marks, snoozes, pins, pictures, vendor switches, snapshot deletes; opens on New Plugins Favorites]]></description>
+      <enclosure url="https://github.com/chezpaul/plugsync-releases/releases/download/v0.1-146/PlugSync-0.1-146.zip" sparkle:edSignature="2w9O0SETvYM1aax0mS4uqDDQtROlc5uh0LoH1/7Z/Sd2JNeAFEQG7caHDR8dbWoyPH0xt1DyQtGWtpCJC+9XDA==" length="6445943" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>PlugSync 0.1 (145)</title>
       <pubDate>Mon, 07 Dec 2026 16:07:43 -0800</pubDate>
       <sparkle:version>145</sparkle:version>
